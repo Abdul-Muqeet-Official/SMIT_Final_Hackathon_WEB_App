@@ -1,0 +1,15 @@
+# Project specific
+**/node_modules/
+**/.env
+**/.env.*
+**/dist/
+**/build/
+**/coverage/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
